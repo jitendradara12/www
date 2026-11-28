@@ -1,60 +1,35 @@
 {
-  "total_today": "4 hrs 16 mins",
-  "total_seconds": 15403.007,
+  "total_today": "1 hr 35 mins",
+  "total_seconds": 5701.101,
   "is_resting": false,
   "projects": [
     {
-      "name": "resume",
-      "text": "1 hr 40 mins",
-      "percent": 39.1
-    },
-    {
-      "name": "nectarlink",
-      "text": "1 hr 16 mins",
-      "percent": 29.9
+      "name": "temp",
+      "text": "1 hr 25 mins",
+      "percent": 89.5
     },
     {
       "name": "lazyportal",
-      "text": "1 hr 9 mins",
-      "percent": 27.2
-    },
-    {
-      "name": "temp",
       "text": "9 mins",
-      "percent": 3.8
+      "percent": 10.5
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "3 hrs 17 mins",
-      "percent": 76.7
+      "text": "1 hr 8 mins",
+      "percent": 72.3
     },
     {
       "name": "Antigravity Desktop",
-      "text": "56 mins",
-      "percent": 22.0
-    },
-    {
-      "name": "Neovim",
-      "text": "1 min",
-      "percent": 0.8
-    },
-    {
-      "name": "Opencode Cli",
-      "text": "1 min",
-      "percent": 0.5
-    },
-    {
-      "name": "Antigravity",
-      "text": "0 secs",
-      "percent": 0.0
+      "text": "26 mins",
+      "percent": 27.7
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "4 hrs 16 mins",
+      "text": "1 hr 35 mins",
       "percent": 100.0
     }
   ],
@@ -65,9 +40,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "22 hrs 57 mins",
-    "daily_average": "48 mins",
-    "total_seconds": 82628.348
+    "total": "27 hrs 12 mins",
+    "daily_average": "43 mins",
+    "total_seconds": 97928.203
   },
-  "last_updated": "2026-11-28T14:57:24Z"
+  "last_updated": "2026-11-28T23:16:26Z"
 }
