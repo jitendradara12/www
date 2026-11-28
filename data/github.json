@@ -1,13 +1,13 @@
 {
-  "sha": "f10d98b79aaaef665c8a8452f13fd5a509af7b4b",
-  "short_sha": "f10d98b",
-  "message": "fix: restore 55s proxy timeout, map 504s, and guard empty future term\u2026",
-  "repo": "jitendradara12/lazyportal",
-  "repo_name": "lazyportal",
+  "sha": "46703c7d33adfb7073f89074b8d825cee6178525",
+  "short_sha": "46703c7",
+  "message": "rebuild #29",
+  "repo": "jitendradara12/NixOS-Hyprland",
+  "repo_name": "NixOS-Hyprland",
   "branch": "master",
-  "date": "2026-11-25T17:51:15Z",
-  "relative_time": "yesterday",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/f10d98b79aaaef665c8a8452f13fd5a509af7b4b",
-  "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-11-27T01:26:23Z"
+  "date": "2026-11-27T17:09:42Z",
+  "relative_time": "21h ago",
+  "commit_url": "https://github.com/jitendradara12/NixOS-Hyprland/commit/46703c7d33adfb7073f89074b8d825cee6178525",
+  "repo_url": "https://github.com/jitendradara12/NixOS-Hyprland",
+  "last_updated": "2026-11-28T14:57:25Z"
 }
