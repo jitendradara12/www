@@ -1,13 +1,13 @@
 {
-  "sha": "46703c7d33adfb7073f89074b8d825cee6178525",
-  "short_sha": "46703c7",
-  "message": "rebuild #29",
-  "repo": "jitendradara12/NixOS-Hyprland",
-  "repo_name": "NixOS-Hyprland",
+  "sha": "fffa6c87ad8d84e7e910f8b490fad7d02341a37c",
+  "short_sha": "fffa6c8",
+  "message": "feat: manually choose the attendance filters",
+  "repo": "jitendradara12/lazyportal",
+  "repo_name": "lazyportal",
   "branch": "master",
-  "date": "2026-11-27T17:09:42Z",
-  "relative_time": "21h ago",
-  "commit_url": "https://github.com/jitendradara12/NixOS-Hyprland/commit/46703c7d33adfb7073f89074b8d825cee6178525",
-  "repo_url": "https://github.com/jitendradara12/NixOS-Hyprland",
-  "last_updated": "2026-11-28T14:57:25Z"
+  "date": "2026-11-28T15:50:09Z",
+  "relative_time": "13h ago",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/fffa6c87ad8d84e7e910f8b490fad7d02341a37c",
+  "repo_url": "https://github.com/jitendradara12/lazyportal",
+  "last_updated": "2026-11-29T05:18:37Z"
 }
