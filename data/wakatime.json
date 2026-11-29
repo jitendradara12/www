@@ -1,35 +1,50 @@
 {
-  "total_today": "1 hr 35 mins",
-  "total_seconds": 5701.101,
+  "total_today": "6 hrs 45 mins",
+  "total_seconds": 24309.227,
   "is_resting": false,
   "projects": [
     {
       "name": "temp",
-      "text": "1 hr 25 mins",
-      "percent": 89.5
+      "text": "3 hrs 19 mins",
+      "percent": 49.3
+    },
+    {
+      "name": "NixOS-Hyprland",
+      "text": "1 hr 42 mins",
+      "percent": 25.3
     },
     {
       "name": "lazyportal",
-      "text": "9 mins",
-      "percent": 10.5
+      "text": "1 hr 18 mins",
+      "percent": 19.4
+    },
+    {
+      "name": "antigravity-nix",
+      "text": "21 mins",
+      "percent": 5.2
+    },
+    {
+      "name": "llm-agents.nix",
+      "text": "3 mins",
+      "percent": 0.7
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "1 hr 8 mins",
-      "percent": 72.3
+      "text": "5 hrs 42 mins",
+      "percent": 84.6
     },
     {
       "name": "Antigravity Desktop",
-      "text": "26 mins",
-      "percent": 27.7
+      "text": "1 hr 2 mins",
+      "percent": 15.4
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "1 hr 35 mins",
+      "text": "6 hrs 45 mins",
       "percent": 100.0
     }
   ],
@@ -40,9 +55,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "27 hrs 12 mins",
-    "daily_average": "43 mins",
-    "total_seconds": 97928.203
+    "total": "32 hrs 22 mins",
+    "daily_average": "46 mins",
+    "total_seconds": 116536.329
   },
-  "last_updated": "2026-11-28T23:16:26Z"
+  "last_updated": "2026-11-29T14:56:53Z"
 }
