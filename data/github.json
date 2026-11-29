@@ -1,13 +1,13 @@
 {
-  "sha": "fffa6c87ad8d84e7e910f8b490fad7d02341a37c",
-  "short_sha": "fffa6c8",
-  "message": "feat: manually choose the attendance filters",
+  "sha": "4f620fb2325b73185cec00909f3fed25567ab044",
+  "short_sha": "4f620fb",
+  "message": "feat(attendance): redesign what-if calculator and sync wrongly-absent\u2026",
   "repo": "jitendradara12/lazyportal",
   "repo_name": "lazyportal",
   "branch": "master",
-  "date": "2026-11-28T15:50:09Z",
-  "relative_time": "13h ago",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/fffa6c87ad8d84e7e910f8b490fad7d02341a37c",
+  "date": "2026-11-28T19:52:55Z",
+  "relative_time": "yesterday",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/4f620fb2325b73185cec00909f3fed25567ab044",
   "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-11-29T05:18:37Z"
+  "last_updated": "2026-11-29T23:38:38Z"
 }
