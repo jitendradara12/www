@@ -1,52 +1,77 @@
 {
-  "total_today": "1 hr 1 min",
-  "total_seconds": 3675.004,
+  "total_today": "3 hrs 51 mins",
+  "total_seconds": 13908.762,
   "is_resting": false,
   "projects": [
     {
+      "name": "Hyprland-Dots",
+      "text": "2 hrs 2 mins",
+      "percent": 52.6
+    },
+    {
       "name": "temp",
-      "text": "57 mins",
-      "percent": 94.5
+      "text": "1 hr 46 mins",
+      "percent": 45.8
+    },
+    {
+      "name": "lazyportal",
+      "text": "15 secs",
+      "percent": 0.1
     },
     {
       "name": "apl2",
       "text": "12 secs",
-      "percent": 0.3
+      "percent": 0.1
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "58 mins",
-      "percent": 94.8
+      "text": "3 hrs 28 mins",
+      "percent": 89.9
+    },
+    {
+      "name": "Opencode Cli",
+      "text": "9 mins",
+      "percent": 4.2
+    },
+    {
+      "name": "Antigravity Desktop",
+      "text": "8 mins",
+      "percent": 3.5
     },
     {
       "name": "Neovim",
       "text": "3 mins",
-      "percent": 5.2
+      "percent": 1.4
+    },
+    {
+      "name": "OpenCode",
+      "text": "2 mins",
+      "percent": 1.1
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "1 hr 1 min",
+      "text": "3 hrs 51 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Nix",
-      "percent": 97.7
+      "percent": 97.8
     },
     {
       "name": "Java",
-      "percent": 2.3
+      "percent": 2.2
     }
   ],
   "rollup_7d": {
-    "total": "36 hrs 15 mins",
-    "daily_average": "43 mins",
-    "total_seconds": 130538.089
+    "total": "39 hrs 6 mins",
+    "daily_average": "47 mins",
+    "total_seconds": 140771.847
   },
-  "last_updated": "2026-11-29T23:38:37Z"
+  "last_updated": "2026-11-30T18:11:53Z"
 }
