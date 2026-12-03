@@ -1,13 +1,13 @@
 {
-  "sha": "d0273473a065130e47a12ed37aee04c4586ec6ec",
-  "short_sha": "d027347",
-  "message": "feat(attendance): animate breakdown status text and show top pending \u2026",
+  "sha": "437349ad387370ebc52a00290a5ea294b9da9768",
+  "short_sha": "437349a",
+  "message": "fix(tls): bundle GoDaddy R1v1 and R1-cross-G2 intermediates",
   "repo": "jitendradara12/lazyportal",
   "repo_name": "lazyportal",
   "branch": "master",
-  "date": "2026-11-29T08:44:03Z",
+  "date": "2026-12-02T10:52:28Z",
   "relative_time": "yesterday",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/d0273473a065130e47a12ed37aee04c4586ec6ec",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/437349ad387370ebc52a00290a5ea294b9da9768",
   "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-11-30T18:11:54Z"
+  "last_updated": "2026-12-03T19:16:05Z"
 }

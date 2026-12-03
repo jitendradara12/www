@@ -1,90 +1,50 @@
 {
-  "total_today": "5 hrs 42 mins",
-  "total_seconds": 20576.8,
+  "total_today": "43 mins",
+  "total_seconds": 2621.683,
   "is_resting": false,
   "projects": [
     {
-      "name": "resume",
-      "text": "1 hr 48 mins",
-      "percent": 31.7
-    },
-    {
-      "name": "grid-load",
-      "text": "1 hr 28 mins",
-      "percent": 25.8
-    },
-    {
-      "name": "t3code",
-      "text": "1 hr 14 mins",
-      "percent": 21.9
-    },
-    {
-      "name": "lazyportal",
-      "text": "55 mins",
-      "percent": 16.2
-    },
-    {
-      "name": "omaconnect",
-      "text": "8 mins",
-      "percent": 2.5
-    },
-    {
-      "name": "Meet \u2013 mrz-hqod-wta",
-      "text": "4 mins",
-      "percent": 1.4
-    },
-    {
-      "name": "goodix-5e0a",
-      "text": "1 min",
-      "percent": 0.6
+      "name": "omarchy-plugin-marketplace",
+      "text": "43 mins",
+      "percent": 100.0
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "5 hrs 16 mins",
-      "percent": 92.2
-    },
-    {
-      "name": "Antigravity Desktop",
-      "text": "16 mins",
-      "percent": 4.8
-    },
-    {
-      "name": "Neovim",
-      "text": "10 mins",
-      "percent": 3.0
+      "text": "43 mins",
+      "percent": 100.0
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "5 hrs 42 mins",
+      "text": "43 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percent": 70.3
+      "percent": 83.2
     },
     {
       "name": "Nix",
-      "percent": 25.2
+      "percent": 13.5
     },
     {
       "name": "Java",
-      "percent": 3.6
+      "percent": 2.6
     },
     {
       "name": "TypeScript",
-      "percent": 0.8
+      "percent": 0.6
     }
   ],
   "rollup_7d": {
-    "total": "37 hrs 56 mins",
-    "daily_average": "39 mins",
-    "total_seconds": 136605.98
+    "total": "38 hrs",
+    "daily_average": "36 mins",
+    "total_seconds": 136813.803
   },
-  "last_updated": "2026-12-02T14:49:44Z"
+  "last_updated": "2026-12-03T19:16:03Z"
 }
