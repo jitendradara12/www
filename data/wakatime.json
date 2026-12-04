@@ -1,50 +1,95 @@
 {
-  "total_today": "43 mins",
-  "total_seconds": 2621.683,
+  "total_today": "6 hrs 7 mins",
+  "total_seconds": 22062.137,
   "is_resting": false,
   "projects": [
     {
+      "name": "resume",
+      "text": "4 hrs 17 mins",
+      "percent": 70.0
+    },
+    {
+      "name": "grid-load",
+      "text": "54 mins",
+      "percent": 14.9
+    },
+    {
       "name": "omarchy-plugin-marketplace",
-      "text": "43 mins",
-      "percent": 100.0
+      "text": "53 mins",
+      "percent": 14.5
+    },
+    {
+      "name": "sastauser",
+      "text": "1 min",
+      "percent": 0.3
+    },
+    {
+      "name": "goodix-5e0a",
+      "text": "52 secs",
+      "percent": 0.2
+    },
+    {
+      "name": "antigravity-cli-wakatime",
+      "text": "0 secs",
+      "percent": 0.0
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "43 mins",
-      "percent": 100.0
+      "text": "5 hrs 36 mins",
+      "percent": 91.4
+    },
+    {
+      "name": "Neovim",
+      "text": "26 mins",
+      "percent": 7.3
+    },
+    {
+      "name": "Antigravity Desktop",
+      "text": "3 mins",
+      "percent": 1.0
+    },
+    {
+      "name": "Opencode Cli",
+      "text": "1 min",
+      "percent": 0.3
+    },
+    {
+      "name": "Antigravity",
+      "text": "0 secs",
+      "percent": 0.0
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "43 mins",
+      "text": "6 hrs 7 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percent": 83.2
+      "percent": 86.7
     },
     {
       "name": "Nix",
-      "percent": 13.5
+      "percent": 10.7
     },
     {
       "name": "Java",
-      "percent": 2.6
+      "percent": 2.1
     },
     {
       "name": "TypeScript",
-      "percent": 0.6
+      "percent": 0.5
     }
   ],
   "rollup_7d": {
-    "total": "38 hrs",
-    "daily_average": "36 mins",
-    "total_seconds": 136813.803
+    "total": "43 hrs 24 mins",
+    "daily_average": "41 mins",
+    "total_seconds": 156254.257
   },
-  "last_updated": "2026-12-03T19:16:03Z"
+  "last_updated": "2026-12-04T12:42:08Z"
 }
