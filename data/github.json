@@ -1,13 +1,13 @@
 {
-  "sha": "437349ad387370ebc52a00290a5ea294b9da9768",
-  "short_sha": "437349a",
-  "message": "fix(tls): bundle GoDaddy R1v1 and R1-cross-G2 intermediates",
-  "repo": "jitendradara12/lazyportal",
-  "repo_name": "lazyportal",
+  "sha": "482146acfee315f5fc77026c08ae1c3606e3d10d",
+  "short_sha": "482146a",
+  "message": "switch agi flake to llm-agents repo",
+  "repo": "jitendradara12/NixOS-Hyprland",
+  "repo_name": "NixOS-Hyprland",
   "branch": "master",
-  "date": "2026-12-02T10:52:28Z",
-  "relative_time": "yesterday",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/437349ad387370ebc52a00290a5ea294b9da9768",
-  "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-03T19:16:05Z"
+  "date": "2026-12-05T17:30:23Z",
+  "relative_time": "6h ago",
+  "commit_url": "https://github.com/jitendradara12/NixOS-Hyprland/commit/482146acfee315f5fc77026c08ae1c3606e3d10d",
+  "repo_url": "https://github.com/jitendradara12/NixOS-Hyprland",
+  "last_updated": "2026-12-05T23:46:02Z"
 }
