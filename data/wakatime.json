@@ -1,40 +1,70 @@
 {
-  "total_today": "6 mins",
-  "total_seconds": 393.353,
-  "is_resting": true,
+  "total_today": "2 hrs 38 mins",
+  "total_seconds": 9487.124,
+  "is_resting": false,
   "projects": [
     {
+      "name": "www",
+      "text": "2 hrs 13 mins",
+      "percent": 84.5
+    },
+    {
       "name": "lazyportal",
-      "text": "6 mins",
-      "percent": 100.0
+      "text": "21 mins",
+      "percent": 13.4
+    },
+    {
+      "name": "antigravity-nix",
+      "text": "2 mins",
+      "percent": 1.5
+    },
+    {
+      "name": "antigravity-flake",
+      "text": "37 secs",
+      "percent": 0.4
+    },
+    {
+      "name": "hatchzip",
+      "text": "15 secs",
+      "percent": 0.2
+    },
+    {
+      "name": "NixOS-Hyprland",
+      "text": "0 secs",
+      "percent": 0.0
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "6 mins",
+      "text": "2 hrs 38 mins",
       "percent": 100.0
+    },
+    {
+      "name": "Antigravity Desktop",
+      "text": "0 secs",
+      "percent": 0.0
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "6 mins",
+      "text": "2 hrs 38 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percent": 86.8
+      "percent": 87.1
     },
     {
       "name": "Nix",
-      "percent": 10.7
+      "percent": 10.4
     },
     {
       "name": "Java",
-      "percent": 2.1
+      "percent": 2.0
     },
     {
       "name": "TypeScript",
@@ -42,9 +72,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "39 hrs 11 mins",
+    "total": "41 hrs 43 mins",
     "daily_average": "31 mins",
-    "total_seconds": 141102.479
+    "total_seconds": 150196.25
   },
-  "last_updated": "2026-12-05T00:33:13Z"
+  "last_updated": "2026-12-05T15:07:02Z"
 }
