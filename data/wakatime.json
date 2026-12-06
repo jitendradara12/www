@@ -1,50 +1,75 @@
 {
-  "total_today": "18 mins",
-  "total_seconds": 1082.444,
-  "is_resting": true,
+  "total_today": "4 hrs 33 mins",
+  "total_seconds": 16399.528,
+  "is_resting": false,
   "projects": [
     {
       "name": "temp",
-      "text": "18 mins",
-      "percent": 100.0
+      "text": "2 hrs 21 mins",
+      "percent": 51.9
+    },
+    {
+      "name": "goodix-5e0a",
+      "text": "2 hrs",
+      "percent": 44.0
+    },
+    {
+      "name": "sastauser",
+      "text": "9 mins",
+      "percent": 3.4
+    },
+    {
+      "name": "ardia",
+      "text": "1 min",
+      "percent": 0.4
+    },
+    {
+      "name": "libfprint-goodix5125",
+      "text": "1 min",
+      "percent": 0.4
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "18 mins",
-      "percent": 100.0
+      "text": "4 hrs 24 mins",
+      "percent": 96.6
+    },
+    {
+      "name": "Antigravity CLI",
+      "text": "9 mins",
+      "percent": 3.4
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "18 mins",
+      "text": "4 hrs 33 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percent": 87.1
+      "percent": 87.7
     },
     {
       "name": "Nix",
-      "percent": 10.4
+      "percent": 9.9
     },
     {
       "name": "Java",
-      "percent": 2.0
+      "percent": 1.9
     },
     {
       "name": "TypeScript",
-      "percent": 0.5
+      "percent": 0.4
     }
   ],
   "rollup_7d": {
-    "total": "32 hrs 44 mins",
-    "daily_average": "26 mins",
-    "total_seconds": 117871.618
+    "total": "36 hrs 59 mins",
+    "daily_average": "27 mins",
+    "total_seconds": 133188.702
   },
-  "last_updated": "2026-12-05T23:46:01Z"
+  "last_updated": "2026-12-06T15:07:12Z"
 }
