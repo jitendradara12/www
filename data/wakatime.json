@@ -1,46 +1,51 @@
 {
-  "total_today": "3 hrs 20 mins",
-  "total_seconds": 12055.08,
+  "total_today": "8 hrs 56 mins",
+  "total_seconds": 32214.826,
   "is_resting": false,
   "projects": [
     {
       "name": "goodix-5e0a",
-      "text": "3 hrs 17 mins",
-      "percent": 98.4
+      "text": "4 hrs 13 mins",
+      "percent": 47.2
+    },
+    {
+      "name": "lazyportal",
+      "text": "2 hrs 38 mins",
+      "percent": 29.5
     },
     {
       "name": "sastauser",
-      "text": "3 mins",
-      "percent": 1.6
+      "text": "2 hrs 5 mins",
+      "percent": 23.4
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "3 hrs 17 mins",
-      "percent": 98.4
+      "text": "8 hrs 25 mins",
+      "percent": 94.2
     },
     {
       "name": "Antigravity CLI",
-      "text": "3 mins",
-      "percent": 1.6
+      "text": "30 mins",
+      "percent": 5.8
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "3 hrs 20 mins",
+      "text": "8 hrs 56 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Python",
-      "percent": 81.8
+      "percent": 75.9
     },
     {
       "name": "Nix",
-      "percent": 17.8
+      "percent": 23.7
     },
     {
       "name": "TypeScript",
@@ -48,9 +53,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "38 hrs 46 mins",
-    "daily_average": "27 mins",
-    "total_seconds": 139616.017
+    "total": "44 hrs 22 mins",
+    "daily_average": "29 mins",
+    "total_seconds": 159775.763
   },
-  "last_updated": "2026-12-07T05:54:59Z"
+  "last_updated": "2026-12-07T18:17:36Z"
 }
