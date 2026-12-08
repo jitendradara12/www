@@ -1,13 +1,13 @@
 {
-  "sha": "27c51f338fa08899ba2b8669b9354a2e29d2b4a8",
-  "short_sha": "27c51f3",
-  "message": "update my goodix",
-  "repo": "jitendradara12/NixOS-Hyprland",
-  "repo_name": "NixOS-Hyprland",
-  "branch": "master",
-  "date": "2026-12-06T18:09:38Z",
-  "relative_time": "5h ago",
-  "commit_url": "https://github.com/jitendradara12/NixOS-Hyprland/commit/27c51f338fa08899ba2b8669b9354a2e29d2b4a8",
-  "repo_url": "https://github.com/jitendradara12/NixOS-Hyprland",
-  "last_updated": "2026-12-06T23:51:23Z"
+  "sha": "15f066846928323e110c612f040e0dfa1b0df967",
+  "short_sha": "15f0668",
+  "message": "Use a passive effect for server-rendered attendance snapshots",
+  "repo": "jitendradara12/lazyportal",
+  "repo_name": "lazyportal",
+  "branch": "codex/simplify-portal-state",
+  "date": "2026-12-07T13:01:24Z",
+  "relative_time": "20h ago",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/15f066846928323e110c612f040e0dfa1b0df967",
+  "repo_url": "https://github.com/jitendradara12/lazyportal",
+  "last_updated": "2026-12-08T09:36:33Z"
 }
