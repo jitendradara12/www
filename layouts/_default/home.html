@@ -18,44 +18,6 @@
     </div>
   </div>
 
-  <script>
-    (function() {
-      const taglines = [
-        "sand is now smarter than me.",
-        "still deciding what belongs here",
-        "calculating p(doom)",
-        "attention is all you need",
-        "not loops. we're doing graphs now",
-        "rebuilding NixOS and low on RAM",
-        "need infinite tokens immediately"
-      ];
-      const taglineEl = document.querySelector('.home-tagline');
-      if (taglineEl) {
-        const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
-        let i = Math.floor(Math.random() * taglines.length), typing;
-        taglineEl.textContent = taglines[i];
-        taglineEl.title = 'click me';
-        function reroll() {
-          clearInterval(typing);
-          i = (i + 1 + Math.floor(Math.random() * (taglines.length - 1))) % taglines.length;
-          const next = taglines[i];
-          if (reducedMotion.matches) {
-            taglineEl.classList.remove('is-typing');
-            taglineEl.textContent = next;
-            return;
-          }
-          let n = 0;
-          taglineEl.classList.add('is-typing');
-          typing = setInterval(() => {
-            taglineEl.textContent = next.slice(0, ++n);
-            if (n >= next.length) { clearInterval(typing); taglineEl.classList.remove('is-typing'); }
-          }, 28);
-        }
-        taglineEl.addEventListener('click', reroll);
-      }
-    })();
-  </script>
-
   <div class="home-bio">
     {{ .Content }}
   </div>
@@ -102,7 +64,5 @@
   </div>
   {{ partial "commit-card.html" . }}
 </section>
-
-{{ partial "github-swr.html" . }}
 
 {{ end }}

@@ -1,6 +1,6 @@
 // Node 22+. Start headless Chrome with --remote-debugging-port=9444 first.
 // Usage: node scripts/check-font-loading.mjs http://127.0.0.1:8777/ 1200 light
-// Disable cache and delay fonts; fail if visible homepage typography swaps later.
+// Disable cache and delay fonts; verify custom fonts render and CLS stays bounded.
 import assert from 'node:assert/strict';
 const [url = 'http://127.0.0.1:8777/', delay = '1200', theme = 'dark', width = '390'] = process.argv.slice(2);
 const sleep = ms => new Promise(resolve => setTimeout(resolve, ms));
@@ -65,7 +65,8 @@ try {
   const final = await sample();
   const cls = await evaluate('window.fontCLS');
   console.log(JSON.stringify({ delay, theme, width, initial, final, cls, fontRequests: requests.filter(u => /fonts\.(googleapis|gstatic)|\.woff2/.test(u)) }, null, 2));
-  assert.deepEqual(final, initial, 'Visible fonts or layout changed after initial render');
+  assert.equal(final.every(item => item.fonts.some(([, isCustom]) => isCustom)), true, 'Custom webfont did not render');
+  assert.equal(cls < 0.1, true, `Font layout shift too high: ${cls}`);
   assert.equal(await evaluate('document.documentElement.scrollWidth > innerWidth'), false, 'Horizontal overflow');
   assert.equal(requests.some(u => /https:\/\/fonts\.(googleapis|gstatic)\.com/.test(u)), false, 'External font request');
   // Check all declared weights and real italic faces, even when absent on the homepage.

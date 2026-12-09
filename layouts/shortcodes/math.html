@@ -1,0 +1,7 @@
+{{- $display := eq (.Get "display") "true" -}}
+{{- $inner := .Inner | strings.TrimSpace -}}
+{{- if $display -}}
+<div class="math-block">{{ transform.ToMath $inner (dict "output" "mathml" "displayMode" true) }}</div>
+{{- else -}}
+{{- transform.ToMath $inner (dict "output" "mathml" "displayMode" false) -}}
+{{- end -}}

@@ -7,8 +7,19 @@ enableRobotsTXT = true
 disableKinds = ["taxonomy", "term"]
 
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "REDIRECTS"]
   section = ["HTML"]
+
+[mediaTypes]
+  [mediaTypes."text/netlify"]
+    suffixes = [""]
+
+[outputFormats]
+  [outputFormats.REDIRECTS]
+    mediaType = "text/netlify"
+    baseName = "_redirects"
+    isPlainText = true
+    notAlternative = true
 
 [frontmatter]
   # if 'date' is missing, resolve to other methods

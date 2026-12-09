@@ -1,4 +1,12 @@
 {{- /* fakegif: Autoplay looping silent video (acts like a lightweight animated GIF). Usage: {{< fakegif "/video.mp4" >}} */ -}}
-<video autoplay loop muted playsinline preload="metadata" loading="lazy" width="1280" height="720" src="{{ index .Params 0 }}">
+{{- $src := index .Params 0 -}}
+{{- $trimmed := strings.TrimPrefix "/" $src -}}
+{{- $res := resources.Get $trimmed | default (resources.Get (printf "media/%s" $trimmed)) -}}
+{{- if $res }}{{ $src = ($res | fingerprint).RelPermalink }}{{ end -}}
+{{- $posterAttr := "" -}}
+{{- $base := replaceRE `\.[^.]+$` "" $trimmed -}}
+{{- $posterRes := resources.Get (printf "%s-poster.webp" $base) | default (resources.Get (printf "media/%s-poster.webp" $base)) -}}
+{{- if $posterRes }}{{ $posterAttr = printf ` poster="%s"` ($posterRes | fingerprint).RelPermalink }}{{ end -}}
+<video autoplay loop muted playsinline preload="none"{{ $posterAttr | safeHTMLAttr }} width="854" height="480" data-src="{{ $src }}">
   Your browser does not support the video tag.
 </video>

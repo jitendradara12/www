@@ -62,8 +62,8 @@ I had
 - 12 separate enrollment stages.
 
 so in total, for every fingerprint matching,  
-it compares it with $8\times12=96$ templates.  
-so the $\text{FAR} = 1 - (1 - 0.012)^{96} \approx 1 - 0.313 = 68.7$%
+it compares it with {{< math >}}8\times12=96{{< /math >}} templates.  
+so the {{< math >}}\text{FAR} = 1 - (1 - 0.012)^{96} \approx 1 - 0.313 = 68.7{{< /math >}}%
 
 that's bad. a stranger has a 70% chance to unlock where my own fingerprints barely get recognised.
 

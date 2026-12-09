@@ -1,16 +1,24 @@
 {{- $dest := .Destination -}}
+{{- $src := $dest -}}
 {{- $img := .Page.Resources.GetMatch $dest -}}
 {{- if not $img -}}
   {{- $img = resources.Get (strings.TrimPrefix "/" $dest) -}}
+  {{- if $img -}}
+    {{- $img = $img | fingerprint -}}
+    {{- $src = $img.RelPermalink -}}
+  {{- end -}}
 {{- end -}}
 <img
-  src="{{ $dest | safeURL }}"
+  src="{{ $src | safeURL }}"
   alt="{{ .Text }}"
   {{- with .Title }} title="{{ . }}"{{ end -}}
   {{- if $img -}}
-    {{- if reflect.IsImageResourceProcessable $img }} width="{{ $img.Width }}" height="{{ $img.Height }}"{{ end -}}
+    {{- if reflect.IsImageResourceProcessable $img }} width="{{ $img.Width }}" height="{{ $img.Height }}"
+    {{- else if strings.HasPrefix $dest "/gifs/" -}}
+      {{- if strings.HasPrefix $dest "/gifs/67." }} width="48" height="48"{{ else }} width="88" height="31"{{ end -}}
+    {{- end -}}
   {{- else if strings.HasPrefix $dest "/gifs/" -}}
-    {{- if eq $dest "/gifs/67.gif" }} width="48" height="48"{{ else }} width="88" height="31"{{ end -}}
+    {{- if strings.HasPrefix $dest "/gifs/67." }} width="48" height="48"{{ else }} width="88" height="31"{{ end -}}
   {{- else -}}
     {{- $staticPath := printf "static/%s" (strings.TrimPrefix "/" $dest) -}}
     {{- if fileExists $staticPath -}}

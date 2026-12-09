@@ -1,0 +1,19 @@
+/resume.pdf https://pub-31d0c0a2113b48878471392e0af84455.r2.dev/resume.pdf 302
+{{- with resources.Get "media/opening-nvim.webm" | fingerprint }}
+/opening-nvim.webm {{ .RelPermalink }} 302
+{{- end }}
+{{- with resources.Get "gifs/67.webp" | fingerprint }}
+/gifs/67.gif {{ .RelPermalink }} 302
+{{- end }}
+{{- with resources.Get "gifs/nix.webp" | fingerprint }}
+/gifs/nix.gif {{ .RelPermalink }} 302
+{{- end }}
+{{- with resources.Get "gifs/linux-now.gif" | fingerprint }}
+/gifs/linux-now.gif {{ .RelPermalink }} 302
+{{- end }}
+{{- with resources.Get "gifs/neovim.png" | fingerprint }}
+/gifs/neovim.png {{ .RelPermalink }} 302
+{{- end }}
+{{- with resources.Get "gifs/tailscale.png" | fingerprint }}
+/gifs/tailscale.png {{ .RelPermalink }} 302
+{{- end }}
