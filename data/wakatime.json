@@ -1,47 +1,47 @@
 {
-  "total_today": "5 hrs 11 mins",
-  "total_seconds": 18697.914,
-  "is_resting": false,
+  "total_today": "4 mins",
+  "total_seconds": 262.076,
+  "is_resting": true,
   "projects": [
     {
-      "name": "opencode",
-      "text": "5 hrs 11 mins",
-      "percent": 99.8
+      "name": "www",
+      "text": "4 mins",
+      "percent": 100.0
     },
     {
-      "name": "goodix-5e0a",
-      "text": "31 secs",
-      "percent": 0.2
+      "name": "omaconnect",
+      "text": "0 secs",
+      "percent": 0.0
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "5 hrs 11 mins",
+      "text": "4 mins",
       "percent": 100.0
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "5 hrs 11 mins",
+      "text": "4 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
-      "name": "Python",
-      "percent": 51.9
+      "name": "Nix",
+      "percent": 66.1
     },
     {
-      "name": "Nix",
-      "percent": 48.1
+      "name": "Python",
+      "percent": 33.9
     }
   ],
   "rollup_7d": {
-    "total": "47 hrs 53 mins",
+    "total": "42 hrs 39 mins",
     "daily_average": "20 mins",
-    "total_seconds": 172405.921
+    "total_seconds": 153569.769
   },
-  "last_updated": "2026-12-09T09:17:56Z"
+  "last_updated": "2026-12-10T02:15:43Z"
 }
