@@ -1,35 +1,35 @@
 {
-  "total_today": "44 mins",
-  "total_seconds": 2687.036,
+  "total_today": "3 hrs 17 mins",
+  "total_seconds": 11877.397,
   "is_resting": false,
   "projects": [
     {
       "name": "anneal",
-      "text": "30 mins",
-      "percent": 68.1
+      "text": "3 hrs 3 mins",
+      "percent": 92.8
     },
     {
       "name": "omaconnect",
       "text": "14 mins",
-      "percent": 31.4
+      "percent": 7.1
     },
     {
       "name": "lazyportal",
       "text": "14 secs",
-      "percent": 0.5
+      "percent": 0.1
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "44 mins",
+      "text": "3 hrs 17 mins",
       "percent": 100.0
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "44 mins",
+      "text": "3 hrs 17 mins",
       "percent": 100.0
     }
   ],
@@ -44,9 +44,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "36 hrs 10 mins",
+    "total": "38 hrs 43 mins",
     "daily_average": "20 mins",
-    "total_seconds": 130243.034
+    "total_seconds": 139433.395
   },
-  "last_updated": "2026-12-10T21:53:50Z"
+  "last_updated": "2026-12-11T13:24:35Z"
 }
