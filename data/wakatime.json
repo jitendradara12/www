@@ -1,52 +1,77 @@
 {
-  "total_today": "3 hrs 17 mins",
-  "total_seconds": 11877.397,
+  "total_today": "6 hrs 7 mins",
+  "total_seconds": 22041.53,
   "is_resting": false,
   "projects": [
     {
+      "name": "lazyportal",
+      "text": "3 hrs 19 mins",
+      "percent": 54.4
+    },
+    {
+      "name": "Calc-test",
+      "text": "1 hr 43 mins",
+      "percent": 28.1
+    },
+    {
       "name": "anneal",
-      "text": "3 hrs 3 mins",
-      "percent": 92.8
+      "text": "1 hr 1 min",
+      "percent": 16.8
+    },
+    {
+      "name": "temp",
+      "text": "1 min",
+      "percent": 0.3
+    },
+    {
+      "name": "ft9201-libfprint",
+      "text": "1 min",
+      "percent": 0.3
+    },
+    {
+      "name": "goodix-5e0a",
+      "text": "18 secs",
+      "percent": 0.1
     },
     {
       "name": "omaconnect",
-      "text": "14 mins",
-      "percent": 7.1
-    },
-    {
-      "name": "lazyportal",
-      "text": "14 secs",
-      "percent": 0.1
+      "text": "4 secs",
+      "percent": 0.0
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "3 hrs 17 mins",
-      "percent": 100.0
+      "text": "6 hrs 6 mins",
+      "percent": 99.7
+    },
+    {
+      "name": "Neovim",
+      "text": "1 min",
+      "percent": 0.3
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "3 hrs 17 mins",
+      "text": "6 hrs 7 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Nix",
-      "percent": 91.2
+      "percent": 94.2
     },
     {
       "name": "Python",
-      "percent": 8.8
+      "percent": 5.8
     }
   ],
   "rollup_7d": {
-    "total": "38 hrs 43 mins",
-    "daily_average": "20 mins",
-    "total_seconds": 139433.395
+    "total": "45 hrs 10 mins",
+    "daily_average": "22 mins",
+    "total_seconds": 162629.168
   },
-  "last_updated": "2026-12-11T13:24:35Z"
+  "last_updated": "2026-12-12T09:06:33Z"
 }
