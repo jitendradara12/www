@@ -8,29 +8,29 @@
   "languages": [
     {
       "name": "Nix",
-      "percent": 65.1
+      "percent": 55.8
     },
     {
       "name": "JavaScript",
-      "percent": 12.3
+      "percent": 22.1
     },
     {
       "name": "TypeScript",
-      "percent": 10.2
+      "percent": 10.0
     },
     {
       "name": "Image (png)",
-      "percent": 6.8
+      "percent": 6.7
     },
     {
       "name": "CSS",
-      "percent": 5.6
+      "percent": 5.5
     }
   ],
   "rollup_7d": {
-    "total": "40 hrs 42 mins",
-    "daily_average": "31 mins",
-    "total_seconds": 146570.243
+    "total": "33 hrs 24 mins",
+    "daily_average": "32 mins",
+    "total_seconds": 120273.053
   },
-  "last_updated": "2026-12-13T03:49:04Z"
+  "last_updated": "2026-12-13T20:49:47Z"
 }

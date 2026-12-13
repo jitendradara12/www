@@ -1,13 +1,13 @@
 {
-  "sha": "883ca2500dc98ca8edf88339f96c5319f505f7cb",
-  "short_sha": "883ca25",
-  "message": "chore(ux): combine all exam schedules in one timeline",
+  "sha": "d9d7a438cbeb450be6c14fb90d30a19db8d8604a",
+  "short_sha": "d9d7a43",
+  "message": "Keep the subject refresh dot visible while a shared history request o\u2026",
   "repo": "jitendradara12/lazyportal",
   "repo_name": "lazyportal",
-  "branch": "master",
-  "date": "2026-12-12T09:27:22Z",
-  "relative_time": "18h ago",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/883ca2500dc98ca8edf88339f96c5319f505f7cb",
+  "branch": "fix/attendance-term-refresh",
+  "date": "2026-12-13T07:18:56Z",
+  "relative_time": "13h ago",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/d9d7a438cbeb450be6c14fb90d30a19db8d8604a",
   "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-13T03:49:05Z"
+  "last_updated": "2026-12-13T20:49:48Z"
 }
