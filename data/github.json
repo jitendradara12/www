@@ -1,13 +1,13 @@
 {
-  "sha": "d9d7a438cbeb450be6c14fb90d30a19db8d8604a",
-  "short_sha": "d9d7a43",
-  "message": "Keep the subject refresh dot visible while a shared history request o\u2026",
+  "sha": "e54513f97566c0629fb1fb54a5012bcbcd93d71c",
+  "short_sha": "e54513f",
+  "message": "Preserve the destination tab under menus when leaving the target picker",
   "repo": "jitendradara12/lazyportal",
   "repo_name": "lazyportal",
-  "branch": "fix/attendance-term-refresh",
-  "date": "2026-12-13T07:18:56Z",
-  "relative_time": "13h ago",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/d9d7a438cbeb450be6c14fb90d30a19db8d8604a",
+  "branch": "perf/frontend-motion",
+  "date": "2026-12-13T12:09:09Z",
+  "relative_time": "23h ago",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/e54513f97566c0629fb1fb54a5012bcbcd93d71c",
   "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-13T20:49:48Z"
+  "last_updated": "2026-12-14T12:08:58Z"
 }

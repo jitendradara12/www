@@ -1,36 +1,88 @@
 {
-  "total_today": "0 secs",
-  "total_seconds": 0.0,
-  "is_resting": true,
-  "projects": [],
-  "editors": [],
-  "operating_systems": [],
+  "total_today": "5 hrs 30 mins",
+  "total_seconds": 19827.742,
+  "is_resting": false,
+  "projects": [
+    {
+      "name": "gfi",
+      "text": "2 hrs 23 mins",
+      "percent": 43.3
+    },
+    {
+      "name": "sastauser",
+      "text": "1 hr 42 mins",
+      "percent": 30.9
+    },
+    {
+      "name": "lazyportal",
+      "text": "1 hr 18 mins",
+      "percent": 23.9
+    },
+    {
+      "name": "NixOS-Hyprland",
+      "text": "3 mins",
+      "percent": 1.1
+    },
+    {
+      "name": "goodix-5e0a",
+      "text": "42 secs",
+      "percent": 0.2
+    }
+  ],
+  "editors": [
+    {
+      "name": "Firefox",
+      "text": "5 hrs 12 mins",
+      "percent": 94.7
+    },
+    {
+      "name": "Antigravity CLI",
+      "text": "13 mins",
+      "percent": 4.0
+    },
+    {
+      "name": "Neovim",
+      "text": "4 mins",
+      "percent": 1.4
+    }
+  ],
+  "operating_systems": [
+    {
+      "name": "Linux",
+      "text": "5 hrs 30 mins",
+      "percent": 100.0
+    }
+  ],
   "languages": [
     {
       "name": "Nix",
-      "percent": 55.8
+      "percent": 52.5
     },
     {
       "name": "JavaScript",
-      "percent": 22.1
+      "percent": 21.1
     },
     {
       "name": "TypeScript",
-      "percent": 10.0
+      "percent": 14.8
     },
     {
       "name": "Image (png)",
-      "percent": 6.7
+      "percent": 6.3
     },
     {
       "name": "CSS",
-      "percent": 5.5
+      "percent": 5.2
+    },
+    {
+      "name": "PHP",
+      "percent": 0.1
     }
   ],
   "rollup_7d": {
-    "total": "33 hrs 24 mins",
-    "daily_average": "32 mins",
-    "total_seconds": 120273.053
+    "total": "38 hrs 55 mins",
+    "daily_average": "29 mins",
+    "total_seconds": 140100.795
   },
-  "last_updated": "2026-12-13T20:49:47Z"
+  "last_updated": "2026-12-14T12:08:58Z"
 }
