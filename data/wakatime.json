@@ -1,88 +1,63 @@
 {
-  "total_today": "5 hrs 30 mins",
-  "total_seconds": 19827.742,
+  "total_today": "4 hrs 4 mins",
+  "total_seconds": 14672.363,
   "is_resting": false,
   "projects": [
     {
+      "name": "t3code",
+      "text": "2 hrs 27 mins",
+      "percent": 60.1
+    },
+    {
       "name": "gfi",
-      "text": "2 hrs 23 mins",
-      "percent": 43.3
-    },
-    {
-      "name": "sastauser",
-      "text": "1 hr 42 mins",
-      "percent": 30.9
-    },
-    {
-      "name": "lazyportal",
-      "text": "1 hr 18 mins",
-      "percent": 23.9
-    },
-    {
-      "name": "NixOS-Hyprland",
-      "text": "3 mins",
-      "percent": 1.1
-    },
-    {
-      "name": "goodix-5e0a",
-      "text": "42 secs",
-      "percent": 0.2
+      "text": "1 hr 37 mins",
+      "percent": 39.9
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "5 hrs 12 mins",
-      "percent": 94.7
-    },
-    {
-      "name": "Antigravity CLI",
-      "text": "13 mins",
-      "percent": 4.0
-    },
-    {
-      "name": "Neovim",
-      "text": "4 mins",
-      "percent": 1.4
+      "text": "4 hrs 4 mins",
+      "percent": 100.0
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "5 hrs 30 mins",
+      "text": "4 hrs 4 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Nix",
-      "percent": 52.5
+      "percent": 47.1
     },
     {
       "name": "JavaScript",
-      "percent": 21.1
+      "percent": 22.2
     },
     {
       "name": "TypeScript",
-      "percent": 14.8
+      "percent": 15.7
     },
     {
       "name": "Image (png)",
-      "percent": 6.3
+      "percent": 6.7
     },
     {
       "name": "CSS",
-      "percent": 5.2
+      "percent": 5.6
     },
     {
       "name": "PHP",
-      "percent": 0.1
+      "percent": 2.8
     }
   ],
   "rollup_7d": {
-    "total": "38 hrs 55 mins",
-    "daily_average": "29 mins",
-    "total_seconds": 140100.795
+    "total": "39 hrs 42 mins",
+    "daily_average": "28 mins",
+    "total_seconds": 142941.9
   },
-  "last_updated": "2026-12-14T12:08:58Z"
+  "last_updated": "2026-12-15T13:39:50Z"
 }
