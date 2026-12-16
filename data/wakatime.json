@@ -1,58 +1,40 @@
 {
-  "total_today": "48 mins",
-  "total_seconds": 2923.812,
-  "is_resting": false,
-  "projects": [
-    {
-      "name": "t3code",
-      "text": "48 mins",
-      "percent": 100.0
-    }
-  ],
-  "editors": [
-    {
-      "name": "Firefox",
-      "text": "48 mins",
-      "percent": 100.0
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "48 mins",
-      "percent": 100.0
-    }
-  ],
+  "total_today": "0 secs",
+  "total_seconds": 0.0,
+  "is_resting": true,
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "Nix",
-      "percent": 42.5
-    },
-    {
-      "name": "JavaScript",
-      "percent": 24.1
-    },
-    {
-      "name": "TypeScript",
-      "percent": 17.1
-    },
-    {
-      "name": "Image (png)",
-      "percent": 7.2
-    },
-    {
-      "name": "CSS",
-      "percent": 6.1
+      "percent": 27.2
     },
     {
       "name": "PHP",
-      "percent": 3.0
+      "percent": 26.0
+    },
+    {
+      "name": "JavaScript",
+      "percent": 20.0
+    },
+    {
+      "name": "TypeScript",
+      "percent": 14.2
+    },
+    {
+      "name": "Image (png)",
+      "percent": 6.0
+    },
+    {
+      "name": "CSS",
+      "percent": 5.0
     }
   ],
   "rollup_7d": {
-    "total": "35 hrs 12 mins",
-    "daily_average": "26 mins",
-    "total_seconds": 126762.646
+    "total": "39 hrs 42 mins",
+    "daily_average": "38 mins",
+    "total_seconds": 142959.320976
   },
-  "last_updated": "2026-12-16T08:19:56Z"
+  "last_updated": "2026-12-16T20:43:14Z"
 }
