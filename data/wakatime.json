@@ -1,40 +1,63 @@
 {
-  "total_today": "0 secs",
-  "total_seconds": 0.0,
-  "is_resting": true,
-  "projects": [],
-  "editors": [],
-  "operating_systems": [],
+  "total_today": "4 hrs 8 mins",
+  "total_seconds": 14889.724,
+  "is_resting": false,
+  "projects": [
+    {
+      "name": "gfi",
+      "text": "3 hrs 52 mins",
+      "percent": 93.8
+    },
+    {
+      "name": "Jobs-scraping-tool",
+      "text": "15 mins",
+      "percent": 6.2
+    }
+  ],
+  "editors": [
+    {
+      "name": "Firefox",
+      "text": "4 hrs 8 mins",
+      "percent": 100.0
+    }
+  ],
+  "operating_systems": [
+    {
+      "name": "Linux",
+      "text": "4 hrs 8 mins",
+      "percent": 100.0
+    }
+  ],
   "languages": [
     {
       "name": "Nix",
-      "percent": 27.2
+      "percent": 26.6
     },
     {
       "name": "PHP",
-      "percent": 26.0
+      "percent": 25.4
     },
     {
       "name": "JavaScript",
-      "percent": 20.0
+      "percent": 19.6
     },
     {
       "name": "TypeScript",
-      "percent": 14.2
+      "percent": 13.9
     },
     {
       "name": "Image (png)",
-      "percent": 6.0
+      "percent": 5.9
     },
     {
       "name": "CSS",
-      "percent": 5.0
+      "percent": 4.9
     }
   ],
   "rollup_7d": {
-    "total": "39 hrs 42 mins",
-    "daily_average": "38 mins",
-    "total_seconds": 142959.320976
+    "total": "43 hrs 50 mins",
+    "daily_average": "33 mins",
+    "total_seconds": 157849.044976
   },
-  "last_updated": "2026-12-16T20:43:14Z"
+  "last_updated": "2026-12-17T12:16:20Z"
 }
