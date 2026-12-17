@@ -1,13 +1,13 @@
 {
-  "sha": "febaf11e4ff90e18b52a61914c70e7202b280e07",
-  "short_sha": "febaf11",
-  "message": "Keep the Goodix engine in the NixOS fprintd closure",
-  "repo": "jitendradara12/goodix-5e0a",
-  "repo_name": "goodix-5e0a",
-  "branch": "master",
-  "date": "2026-12-14T11:33:39Z",
-  "relative_time": "yesterday",
-  "commit_url": "https://github.com/jitendradara12/goodix-5e0a/commit/febaf11e4ff90e18b52a61914c70e7202b280e07",
-  "repo_url": "https://github.com/jitendradara12/goodix-5e0a",
-  "last_updated": "2026-12-15T13:39:51Z"
+  "sha": "2bf1693b6af39ed9e98ce25b437885d130f2250a",
+  "short_sha": "2bf1693",
+  "message": "Keep attendance counts, history validation and advice consistent",
+  "repo": "jitendradara12/lazyportal",
+  "repo_name": "lazyportal",
+  "branch": "codex/portal-read-fixes",
+  "date": "2026-12-17T16:47:28Z",
+  "relative_time": "4h ago",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/2bf1693b6af39ed9e98ce25b437885d130f2250a",
+  "repo_url": "https://github.com/jitendradara12/lazyportal",
+  "last_updated": "2026-12-17T21:44:09Z"
 }
