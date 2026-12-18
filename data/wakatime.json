@@ -1,83 +1,153 @@
 {
-  "total_today": "3 hrs 35 mins",
-  "total_seconds": 12950.437,
+  "total_today": "8 hrs 28 mins",
+  "total_seconds": 30522.245,
   "is_resting": false,
   "projects": [
     {
+      "name": "Jobs-scraping-tool",
+      "text": "2 hrs 49 mins",
+      "percent": 33.4
+    },
+    {
       "name": "lazyportal",
-      "text": "1 hr 48 mins",
-      "percent": 50.0
+      "text": "2 hrs 1 min",
+      "percent": 24.0
+    },
+    {
+      "name": "work",
+      "text": "1 hr 8 mins",
+      "percent": 13.4
     },
     {
       "name": "supabase-backup",
-      "text": "1 hr",
-      "percent": 28.2
+      "text": "1 hr 7 mins",
+      "percent": 13.3
     },
     {
-      "name": "Jobs-scraping-tool",
-      "text": "26 mins",
-      "percent": 12.2
+      "name": "gfi",
+      "text": "53 mins",
+      "percent": 10.5
     },
     {
       "name": "omaconnect",
       "text": "7 mins",
-      "percent": 3.3
+      "percent": 1.4
     },
     {
-      "name": "gfi",
-      "text": "6 mins",
-      "percent": 2.8
+      "name": "NixOS-Hyprland",
+      "text": "4 mins",
+      "percent": 0.9
+    },
+    {
+      "name": "tool",
+      "text": "3 mins",
+      "percent": 0.8
+    },
+    {
+      "name": "agy-at-home",
+      "text": "3 mins",
+      "percent": 0.7
+    },
+    {
+      "name": "goodix-5e0a",
+      "text": "15 secs",
+      "percent": 0.1
+    },
+    {
+      "name": "darkline",
+      "text": "14 secs",
+      "percent": 0.1
+    },
+    {
+      "name": "www",
+      "text": "5 secs",
+      "percent": 0.0
+    },
+    {
+      "name": "grid-load",
+      "text": "3 secs",
+      "percent": 0.0
     }
   ],
   "editors": [
     {
       "name": "Firefox",
-      "text": "3 hrs 22 mins",
-      "percent": 93.7
+      "text": "6 hrs 54 mins",
+      "percent": 81.4
+    },
+    {
+      "name": "Antigravity",
+      "text": "28 mins",
+      "percent": 5.5
     },
     {
       "name": "Neovim",
-      "text": "13 mins",
-      "percent": 6.3
+      "text": "27 mins",
+      "percent": 5.4
+    },
+    {
+      "name": "Codex Vscode",
+      "text": "25 mins",
+      "percent": 5.0
+    },
+    {
+      "name": "Opencode Cli",
+      "text": "7 mins",
+      "percent": 1.4
+    },
+    {
+      "name": "Antigravity CLI",
+      "text": "4 mins",
+      "percent": 0.9
+    },
+    {
+      "name": "Antigravity Desktop",
+      "text": "43 secs",
+      "percent": 0.1
+    },
+    {
+      "name": "OpenCode",
+      "text": "19 secs",
+      "percent": 0.1
     }
   ],
   "operating_systems": [
     {
       "name": "Linux",
-      "text": "3 hrs 35 mins",
+      "text": "8 hrs 28 mins",
       "percent": 100.0
     }
   ],
   "languages": [
     {
       "name": "Bash",
-      "percent": 31.9
+      "percent": 39.3
     },
     {
       "name": "PHP",
-      "percent": 20.1
+      "percent": 20.6
     },
     {
       "name": "JavaScript",
-      "percent": 15.5
+      "percent": 12.9
     },
     {
       "name": "Nix",
-      "percent": 13.1
+      "percent": 10.9
     },
     {
       "name": "TypeScript",
-      "percent": 11.0
+      "percent": 9.1
     },
     {
       "name": "Image (png)",
-      "percent": 4.6
+      "percent": 3.9
     }
   ],
   "rollup_7d": {
-    "total": "45 hrs 40 mins",
-    "daily_average": "41 mins",
-    "total_seconds": 164432.620976
+    "total": "50 hrs 33 mins",
+    "daily_average": "49 mins",
+    "total_seconds": 182004.428976
   },
-  "last_updated": "2026-12-18T11:54:54Z"
+  "last_updated": "2026-12-18T17:18:24Z"
 }
