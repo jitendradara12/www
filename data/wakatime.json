@@ -1,40 +1,83 @@
 {
-  "total_today": "0 secs",
-  "total_seconds": 0.0,
-  "is_resting": true,
-  "projects": [],
-  "editors": [],
-  "operating_systems": [],
+  "total_today": "3 hrs 35 mins",
+  "total_seconds": 12950.437,
+  "is_resting": false,
+  "projects": [
+    {
+      "name": "lazyportal",
+      "text": "1 hr 48 mins",
+      "percent": 50.0
+    },
+    {
+      "name": "supabase-backup",
+      "text": "1 hr",
+      "percent": 28.2
+    },
+    {
+      "name": "Jobs-scraping-tool",
+      "text": "26 mins",
+      "percent": 12.2
+    },
+    {
+      "name": "omaconnect",
+      "text": "7 mins",
+      "percent": 3.3
+    },
+    {
+      "name": "gfi",
+      "text": "6 mins",
+      "percent": 2.8
+    }
+  ],
+  "editors": [
+    {
+      "name": "Firefox",
+      "text": "3 hrs 22 mins",
+      "percent": 93.7
+    },
+    {
+      "name": "Neovim",
+      "text": "13 mins",
+      "percent": 6.3
+    }
+  ],
+  "operating_systems": [
+    {
+      "name": "Linux",
+      "text": "3 hrs 35 mins",
+      "percent": 100.0
+    }
+  ],
   "languages": [
     {
+      "name": "Bash",
+      "percent": 31.9
+    },
+    {
       "name": "PHP",
-      "percent": 24.8
+      "percent": 20.1
     },
     {
       "name": "JavaScript",
-      "percent": 19.1
+      "percent": 15.5
     },
     {
       "name": "Nix",
-      "percent": 16.2
-    },
-    {
-      "name": "Bash",
-      "percent": 16.0
+      "percent": 13.1
     },
     {
       "name": "TypeScript",
-      "percent": 13.5
+      "percent": 11.0
     },
     {
       "name": "Image (png)",
-      "percent": 5.7
+      "percent": 4.6
     }
   ],
   "rollup_7d": {
-    "total": "41 hrs 45 mins",
-    "daily_average": "39 mins",
-    "total_seconds": 150347.342976
+    "total": "45 hrs 40 mins",
+    "daily_average": "41 mins",
+    "total_seconds": 164432.620976
   },
-  "last_updated": "2026-12-17T21:44:08Z"
+  "last_updated": "2026-12-18T11:54:54Z"
 }
