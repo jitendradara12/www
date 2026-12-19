@@ -1,26 +1,74 @@
 {
-  "total_today": "0 secs",
-  "total_seconds": 0.0,
-  "is_resting": true,
-  "projects": [],
-  "editors": [],
-  "operating_systems": [],
+  "total_today": "4 hrs 10 mins",
+  "total_seconds": 15025.498,
+  "is_resting": false,
+  "projects": [
+    {
+      "name": "t3code",
+      "text": "2 hrs 7 mins",
+      "percent": 51.0
+    },
+    {
+      "name": "tool",
+      "text": "1 hr 7 mins",
+      "percent": 26.9
+    },
+    {
+      "name": "work",
+      "text": "53 mins",
+      "percent": 21.6
+    },
+    {
+      "name": "gfi",
+      "text": "1 min",
+      "percent": 0.6
+    }
+  ],
+  "editors": [
+    {
+      "name": "Firefox",
+      "text": "3 hrs 21 mins",
+      "percent": 80.5
+    },
+    {
+      "name": "Codex Vscode",
+      "text": "45 mins",
+      "percent": 18.1
+    },
+    {
+      "name": "Antigravity",
+      "text": "2 mins",
+      "percent": 1.1
+    },
+    {
+      "name": "Antigravity Desktop",
+      "text": "28 secs",
+      "percent": 0.2
+    }
+  ],
+  "operating_systems": [
+    {
+      "name": "Linux",
+      "text": "4 hrs 10 mins",
+      "percent": 100.0
+    }
+  ],
   "languages": [
     {
       "name": "Bash",
-      "percent": 58.8
+      "percent": 48.1
     },
     {
       "name": "PHP",
-      "percent": 30.8
+      "percent": 43.4
     },
     {
       "name": "JavaScript",
-      "percent": 8.9
+      "percent": 7.3
     },
     {
       "name": "Nix",
-      "percent": 1.4
+      "percent": 1.1
     },
     {
       "name": "HTML",
@@ -32,9 +80,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "42 hrs 36 mins",
-    "daily_average": "39 mins",
-    "total_seconds": 153410.064976
+    "total": "47 hrs 2 mins",
+    "daily_average": "40 mins",
+    "total_seconds": 169374.844976
   },
-  "last_updated": "2026-12-18T21:31:06Z"
+  "last_updated": "2026-12-19T11:25:02Z"
 }
