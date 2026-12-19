@@ -1,13 +1,13 @@
 {
-  "sha": "dddb2f1b4fe3bc4b89249570e2a90468c48cd32e",
-  "short_sha": "dddb2f1",
-  "message": "Seed the Android offline test from a real same-origin APK document",
-  "repo": "jitendradara12/lazyportal",
-  "repo_name": "lazyportal",
-  "branch": "codex/contain-gpa-chart",
-  "date": "2026-12-18T13:49:46Z",
-  "relative_time": "21h ago",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/dddb2f1b4fe3bc4b89249570e2a90468c48cd32e",
-  "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-19T11:25:03Z"
+  "sha": "eff1c9890406f1b26458f22480b121c36554428c",
+  "short_sha": "eff1c98",
+  "message": "Retain browser location restrictions for remote SmartRecruiters listings",
+  "repo": "techgfi/tool",
+  "repo_name": "tool",
+  "branch": "refactor",
+  "date": "2026-12-19T07:21:17Z",
+  "relative_time": "13h ago",
+  "commit_url": "https://github.com/techgfi/tool/commit/eff1c9890406f1b26458f22480b121c36554428c",
+  "repo_url": "https://github.com/techgfi/tool",
+  "last_updated": "2026-12-19T20:50:03Z"
 }
