@@ -1,13 +1,13 @@
 {
-  "sha": "eff1c9890406f1b26458f22480b121c36554428c",
-  "short_sha": "eff1c98",
-  "message": "Retain browser location restrictions for remote SmartRecruiters listings",
-  "repo": "techgfi/tool",
-  "repo_name": "tool",
-  "branch": "refactor",
-  "date": "2026-12-19T07:21:17Z",
-  "relative_time": "13h ago",
-  "commit_url": "https://github.com/techgfi/tool/commit/eff1c9890406f1b26458f22480b121c36554428c",
-  "repo_url": "https://github.com/techgfi/tool",
-  "last_updated": "2026-12-19T20:50:03Z"
+  "sha": "5c98de030dd21d0a1b7fb4fdcbe18214dfe6fa3b",
+  "short_sha": "5c98de0",
+  "message": "Run an isolated offline demo with sample records for all five tabs (#88)",
+  "repo": "jitendradara12/lazyportal",
+  "repo_name": "lazyportal",
+  "branch": "master",
+  "date": "2026-12-19T12:57:19Z",
+  "relative_time": "14h ago",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/5c98de030dd21d0a1b7fb4fdcbe18214dfe6fa3b",
+  "repo_url": "https://github.com/jitendradara12/lazyportal",
+  "last_updated": "2026-12-20T03:26:14Z"
 }
