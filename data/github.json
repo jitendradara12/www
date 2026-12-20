@@ -1,13 +1,13 @@
 {
-  "sha": "020237e7b1626df4261f4733dc32f351b2a6cdd9",
-  "short_sha": "020237e",
-  "message": "Balance mobile sign-in and show captcha only when manual recovery is \u2026",
+  "sha": "3d225f5374cf3166de6d3df0b6d28c43f8eaf8b5",
+  "short_sha": "3d225f5",
+  "message": "Keep desktop sign-in centered when logout focuses the password field \u2026",
   "repo": "jitendradara12/lazyportal",
   "repo_name": "lazyportal",
   "branch": "feat/public-calendar",
-  "date": "2026-12-19T14:20:08Z",
+  "date": "2026-12-19T14:29:39Z",
   "relative_time": "yesterday",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/020237e7b1626df4261f4733dc32f351b2a6cdd9",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/3d225f5374cf3166de6d3df0b6d28c43f8eaf8b5",
   "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-20T16:44:07Z"
+  "last_updated": "2026-12-20T21:01:15Z"
 }
