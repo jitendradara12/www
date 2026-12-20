@@ -1,13 +1,13 @@
 {
-  "sha": "5c98de030dd21d0a1b7fb4fdcbe18214dfe6fa3b",
-  "short_sha": "5c98de0",
-  "message": "Run an isolated offline demo with sample records for all five tabs (#88)",
+  "sha": "020237e7b1626df4261f4733dc32f351b2a6cdd9",
+  "short_sha": "020237e",
+  "message": "Balance mobile sign-in and show captcha only when manual recovery is \u2026",
   "repo": "jitendradara12/lazyportal",
   "repo_name": "lazyportal",
-  "branch": "master",
-  "date": "2026-12-19T12:57:19Z",
-  "relative_time": "14h ago",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/5c98de030dd21d0a1b7fb4fdcbe18214dfe6fa3b",
+  "branch": "feat/public-calendar",
+  "date": "2026-12-19T14:20:08Z",
+  "relative_time": "yesterday",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/020237e7b1626df4261f4733dc32f351b2a6cdd9",
   "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-20T03:26:14Z"
+  "last_updated": "2026-12-20T16:44:07Z"
 }
