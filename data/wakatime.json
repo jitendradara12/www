@@ -1,89 +1,36 @@
 {
-  "total_today": "3 hrs 18 mins",
-  "total_seconds": 11915.412,
-  "is_resting": false,
-  "projects": [
-    {
-      "name": "supabase-backup",
-      "text": "2 hrs 20 mins",
-      "percent": 70.9
-    },
-    {
-      "name": "gfi",
-      "text": "46 mins",
-      "percent": 23.5
-    },
-    {
-      "name": "tool",
-      "text": "6 mins",
-      "percent": 3.2
-    },
-    {
-      "name": "lazyportal",
-      "text": "4 mins",
-      "percent": 2.0
-    },
-    {
-      "name": "gpt-6-3-astra-routing-evidence",
-      "text": "37 secs",
-      "percent": 0.3
-    }
-  ],
-  "editors": [
-    {
-      "name": "Firefox",
-      "text": "2 hrs 31 mins",
-      "percent": 76.2
-    },
-    {
-      "name": "Codex Vscode",
-      "text": "46 mins",
-      "percent": 23.5
-    },
-    {
-      "name": "Antigravity CLI",
-      "text": "36 secs",
-      "percent": 0.3
-    },
-    {
-      "name": "Antigravity",
-      "text": "0 secs",
-      "percent": 0.0
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "3 hrs 18 mins",
-      "percent": 100.0
-    }
-  ],
+  "total_today": "0 secs",
+  "total_seconds": 0.0,
+  "is_resting": true,
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 34.3
+      "percent": 38.5
     },
     {
       "name": "Bash",
-      "percent": 28.1
+      "percent": 31.1
     },
     {
       "name": "PHP",
-      "percent": 25.5
+      "percent": 17.2
     },
     {
       "name": "HTML",
-      "percent": 6.7
+      "percent": 7.4
     },
     {
       "name": "directory",
-      "percent": 5.3
+      "percent": 5.9
     }
   ],
   "rollup_7d": {
-    "total": "48 hrs 31 mins",
-    "daily_average": "1 hr 7 mins",
-    "total_seconds": 174667.519976
+    "total": "44 hrs 43 mins",
+    "daily_average": "1 hr 24 mins",
+    "total_seconds": 160999.225976
   },
-  "last_updated": "2026-12-21T14:04:19Z"
+  "last_updated": "2026-12-21T23:59:06Z"
 }
