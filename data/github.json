@@ -1,13 +1,13 @@
 {
-  "sha": "3d225f5374cf3166de6d3df0b6d28c43f8eaf8b5",
-  "short_sha": "3d225f5",
-  "message": "Keep desktop sign-in centered when logout focuses the password field \u2026",
+  "sha": "b2440e795b15fa3997e42b98c8464e02cc22bb5c",
+  "short_sha": "b2440e7",
+  "message": "perf(web): load linked screens earlier and balance attendance reads",
   "repo": "jitendradara12/lazyportal",
   "repo_name": "lazyportal",
-  "branch": "feat/public-calendar",
-  "date": "2026-12-19T14:29:39Z",
+  "branch": "master",
+  "date": "2026-12-19T16:58:49Z",
   "relative_time": "yesterday",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/3d225f5374cf3166de6d3df0b6d28c43f8eaf8b5",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/b2440e795b15fa3997e42b98c8464e02cc22bb5c",
   "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-20T21:01:15Z"
+  "last_updated": "2026-12-21T03:45:20Z"
 }
