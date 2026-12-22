@@ -1,54 +1,36 @@
 {
-  "total_today": "4 mins",
-  "total_seconds": 299.76,
+  "total_today": "0 secs",
+  "total_seconds": 0.0,
   "is_resting": true,
-  "projects": [
-    {
-      "name": "lazyportal",
-      "text": "4 mins",
-      "percent": 100.0
-    }
-  ],
-  "editors": [
-    {
-      "name": "Firefox",
-      "text": "4 mins",
-      "percent": 100.0
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "4 mins",
-      "percent": 100.0
-    }
-  ],
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 38.5
+      "percent": 39.1
     },
     {
       "name": "Bash",
-      "percent": 31.1
+      "percent": 30.8
     },
     {
       "name": "PHP",
-      "percent": 17.2
+      "percent": 16.6
     },
     {
       "name": "HTML",
-      "percent": 7.4
+      "percent": 7.5
     },
     {
       "name": "directory",
-      "percent": 5.9
+      "percent": 6.0
     }
   ],
   "rollup_7d": {
-    "total": "44 hrs 48 mins",
-    "daily_average": "1 hr 12 mins",
-    "total_seconds": 161298.985976
+    "total": "43 hrs 51 mins",
+    "daily_average": "1 hr 24 mins",
+    "total_seconds": 157879.273
   },
-  "last_updated": "2026-12-22T06:17:16Z"
+  "last_updated": "2026-12-22T18:40:43Z"
 }
