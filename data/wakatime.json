@@ -1,10 +1,48 @@
 {
-  "total_today": "0 secs",
-  "total_seconds": 0.0,
-  "is_resting": true,
-  "projects": [],
-  "editors": [],
-  "operating_systems": [],
+  "total_today": "5 hrs 11 mins",
+  "total_seconds": 18701.52,
+  "is_resting": false,
+  "projects": [
+    {
+      "name": "tool",
+      "text": "4 hrs 45 mins",
+      "percent": 91.7
+    },
+    {
+      "name": "lazyportal",
+      "text": "14 mins",
+      "percent": 4.6
+    },
+    {
+      "name": "work",
+      "text": "11 mins",
+      "percent": 3.7
+    }
+  ],
+  "editors": [
+    {
+      "name": "Firefox",
+      "text": "5 hrs 1 min",
+      "percent": 96.8
+    },
+    {
+      "name": "Antigravity",
+      "text": "6 mins",
+      "percent": 2.1
+    },
+    {
+      "name": "Antigravity Desktop",
+      "text": "3 mins",
+      "percent": 1.1
+    }
+  ],
+  "operating_systems": [
+    {
+      "name": "Linux",
+      "text": "5 hrs 11 mins",
+      "percent": 100.0
+    }
+  ],
   "languages": [
     {
       "name": "JavaScript",
@@ -28,9 +66,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "43 hrs 51 mins",
-    "daily_average": "1 hr 24 mins",
-    "total_seconds": 157879.273
+    "total": "49 hrs 32 mins",
+    "daily_average": "1 hr 16 mins",
+    "total_seconds": 178363.654
   },
-  "last_updated": "2026-12-22T18:40:43Z"
+  "last_updated": "2026-12-23T13:00:22Z"
 }
