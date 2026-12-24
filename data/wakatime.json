@@ -1,109 +1,32 @@
 {
-  "total_today": "3 hrs 58 mins",
-  "total_seconds": 14322.604,
-  "is_resting": false,
-  "projects": [
-    {
-      "name": "tool",
-      "text": "1 hr 24 mins",
-      "percent": 35.5
-    },
-    {
-      "name": "gfi-health-monitor",
-      "text": "55 mins",
-      "percent": 23.1
-    },
-    {
-      "name": "gfi",
-      "text": "30 mins",
-      "percent": 13.0
-    },
-    {
-      "name": "hyprdotfiles",
-      "text": "19 mins",
-      "percent": 8.0
-    },
-    {
-      "name": "lazyportal",
-      "text": "18 mins",
-      "percent": 7.6
-    },
-    {
-      "name": "resume-parser",
-      "text": "13 mins",
-      "percent": 5.8
-    },
-    {
-      "name": "work",
-      "text": "12 mins",
-      "percent": 5.3
-    },
-    {
-      "name": "omarchy",
-      "text": "3 mins",
-      "percent": 1.6
-    },
-    {
-      "name": "supabase-backup",
-      "text": "17 secs",
-      "percent": 0.1
-    }
-  ],
-  "editors": [
-    {
-      "name": "Firefox",
-      "text": "3 hrs 15 mins",
-      "percent": 81.9
-    },
-    {
-      "name": "Codex Vscode",
-      "text": "38 mins",
-      "percent": 16.1
-    },
-    {
-      "name": "Antigravity",
-      "text": "4 mins",
-      "percent": 1.9
-    },
-    {
-      "name": "Antigravity Desktop",
-      "text": "0 secs",
-      "percent": 0.0
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "3 hrs 58 mins",
-      "percent": 100.0
-    }
-  ],
+  "total_today": "0 secs",
+  "total_seconds": 0.0,
+  "is_resting": true,
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 42.5
-    },
-    {
-      "name": "Bash",
-      "percent": 24.9
+      "percent": 59.3
     },
     {
       "name": "PHP",
-      "percent": 18.0
+      "percent": 20.4
     },
     {
       "name": "HTML",
-      "percent": 8.1
+      "percent": 11.3
     },
     {
       "name": "directory",
-      "percent": 6.5
+      "percent": 9.0
     }
   ],
   "rollup_7d": {
-    "total": "48 hrs 44 mins",
+    "total": "42 hrs 19 mins",
     "daily_average": "1 hr 15 mins",
-    "total_seconds": 175487.78
+    "total_seconds": 152364.513
   },
-  "last_updated": "2026-12-24T13:08:50Z"
+  "last_updated": "2026-12-24T22:26:40Z"
 }
