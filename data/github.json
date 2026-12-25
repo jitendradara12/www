@@ -1,13 +1,13 @@
 {
-  "sha": "b2440e795b15fa3997e42b98c8464e02cc22bb5c",
-  "short_sha": "b2440e7",
-  "message": "perf(web): load linked screens earlier and balance attendance reads",
-  "repo": "jitendradara12/lazyportal",
-  "repo_name": "lazyportal",
-  "branch": "master",
-  "date": "2026-12-19T16:58:49Z",
-  "relative_time": "yesterday",
-  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/b2440e795b15fa3997e42b98c8464e02cc22bb5c",
-  "repo_url": "https://github.com/jitendradara12/lazyportal",
-  "last_updated": "2026-12-21T03:45:20Z"
+  "sha": "587f42403f7b1887af6dfd84e1b990a35e5c2f8b",
+  "short_sha": "587f424",
+  "message": "Merge pull request #6 from techgfi/cleanup/dead-boards-and-pubdate",
+  "repo": "techgfi/tool",
+  "repo_name": "tool",
+  "branch": "main",
+  "date": "2026-12-25T07:10:54Z",
+  "relative_time": "15h ago",
+  "commit_url": "https://github.com/techgfi/tool/commit/587f42403f7b1887af6dfd84e1b990a35e5c2f8b",
+  "repo_url": "https://github.com/techgfi/tool",
+  "last_updated": "2026-12-25T22:25:03Z"
 }

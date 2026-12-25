@@ -1,80 +1,20 @@
 {
-  "total_today": "3 hrs 19 mins",
-  "total_seconds": 11982.19,
-  "is_resting": false,
-  "projects": [
-    {
-      "name": "ardia",
-      "text": "1 hr",
-      "percent": 30.5
-    },
-    {
-      "name": "lazyportal",
-      "text": "1 hr",
-      "percent": 30.1
-    },
-    {
-      "name": "gfi",
-      "text": "48 mins",
-      "percent": 24.4
-    },
-    {
-      "name": "www",
-      "text": "28 mins",
-      "percent": 14.4
-    },
-    {
-      "name": "tool",
-      "text": "1 min",
-      "percent": 0.6
-    }
-  ],
-  "editors": [
-    {
-      "name": "Firefox",
-      "text": "2 hrs 44 mins",
-      "percent": 82.3
-    },
-    {
-      "name": "Antigravity",
-      "text": "28 mins",
-      "percent": 14.1
-    },
-    {
-      "name": "Antigravity Desktop",
-      "text": "7 mins",
-      "percent": 3.7
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "3 hrs 19 mins",
-      "percent": 100.0
-    }
-  ],
+  "total_today": "0 secs",
+  "total_seconds": 0.0,
+  "is_resting": true,
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 59.3
-    },
-    {
-      "name": "PHP",
-      "percent": 20.4
-    },
-    {
-      "name": "HTML",
-      "percent": 11.3
-    },
-    {
-      "name": "directory",
-      "percent": 9.0
+      "percent": 100.0
     }
   ],
   "rollup_7d": {
-    "total": "46 hrs 20 mins",
-    "daily_average": "1 hr 12 mins",
-    "total_seconds": 166839.83
+    "total": "37 hrs 41 mins",
+    "daily_average": "43 mins",
+    "total_seconds": 135697.7
   },
-  "last_updated": "2026-12-25T12:58:39Z"
+  "last_updated": "2026-12-25T22:25:02Z"
 }
