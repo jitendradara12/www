@@ -1,13 +1,13 @@
 {
-  "sha": "587f42403f7b1887af6dfd84e1b990a35e5c2f8b",
-  "short_sha": "587f424",
-  "message": "Merge pull request #6 from techgfi/cleanup/dead-boards-and-pubdate",
-  "repo": "techgfi/tool",
-  "repo_name": "tool",
+  "sha": "f38104ad5fe0f16a55929d4a5d57ba4e0bdaa906",
+  "short_sha": "f38104a",
+  "message": "Use portable Bash shebangs in four local scripts",
+  "repo": "jitendradara12/Hyprland-Dots",
+  "repo_name": "Hyprland-Dots",
   "branch": "main",
-  "date": "2026-12-25T07:10:54Z",
+  "date": "2026-12-25T12:45:42Z",
   "relative_time": "15h ago",
-  "commit_url": "https://github.com/techgfi/tool/commit/587f42403f7b1887af6dfd84e1b990a35e5c2f8b",
-  "repo_url": "https://github.com/techgfi/tool",
-  "last_updated": "2026-12-25T22:25:03Z"
+  "commit_url": "https://github.com/jitendradara12/Hyprland-Dots/commit/f38104ad5fe0f16a55929d4a5d57ba4e0bdaa906",
+  "repo_url": "https://github.com/jitendradara12/Hyprland-Dots",
+  "last_updated": "2026-12-26T04:22:20Z"
 }
