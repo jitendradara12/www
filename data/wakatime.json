@@ -1,10 +1,28 @@
 {
-  "total_today": "0 secs",
-  "total_seconds": 0.0,
-  "is_resting": true,
-  "projects": [],
-  "editors": [],
-  "operating_systems": [],
+  "total_today": "41 mins",
+  "total_seconds": 2488.11,
+  "is_resting": false,
+  "projects": [
+    {
+      "name": "www",
+      "text": "41 mins",
+      "percent": 100.0
+    }
+  ],
+  "editors": [
+    {
+      "name": "Firefox",
+      "text": "41 mins",
+      "percent": 100.0
+    }
+  ],
+  "operating_systems": [
+    {
+      "name": "Linux",
+      "text": "41 mins",
+      "percent": 100.0
+    }
+  ],
   "languages": [
     {
       "name": "JavaScript",
@@ -12,9 +30,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "37 hrs 41 mins",
-    "daily_average": "43 mins",
-    "total_seconds": 135697.7
+    "total": "38 hrs 23 mins",
+    "daily_average": "37 mins",
+    "total_seconds": 138185.81
   },
-  "last_updated": "2026-12-25T22:25:02Z"
+  "last_updated": "2026-12-26T12:20:09Z"
 }
