@@ -1,20 +1,61 @@
 {
-  "total_today": "0 secs",
-  "total_seconds": 0.0,
-  "is_resting": true,
-  "projects": [],
-  "editors": [],
-  "operating_systems": [],
-  "languages": [
+  "total_today": "3 hrs 10 mins",
+  "total_seconds": 11456.767,
+  "is_resting": false,
+  "projects": [
     {
-      "name": "JavaScript",
+      "name": "lazyportal",
+      "text": "2 hrs 42 mins",
+      "percent": 85.1
+    },
+    {
+      "name": "sastauser",
+      "text": "28 mins",
+      "percent": 14.9
+    }
+  ],
+  "editors": [
+    {
+      "name": "Codex Vscode",
+      "text": "2 hrs 42 mins",
+      "percent": 85.1
+    },
+    {
+      "name": "Antigravity",
+      "text": "17 mins",
+      "percent": 9.3
+    },
+    {
+      "name": "Firefox",
+      "text": "10 mins",
+      "percent": 5.6
+    }
+  ],
+  "operating_systems": [
+    {
+      "name": "Linux",
+      "text": "3 hrs 10 mins",
       "percent": 100.0
     }
   ],
+  "languages": [
+    {
+      "name": "Java",
+      "percent": 68.9
+    },
+    {
+      "name": "JavaScript",
+      "percent": 27.7
+    },
+    {
+      "name": "Groovy",
+      "percent": 3.4
+    }
+  ],
   "rollup_7d": {
-    "total": "36 hrs 31 mins",
-    "daily_average": "44 mins",
-    "total_seconds": 131502.474
+    "total": "41 hrs 41 mins",
+    "daily_average": "1 hr 10 mins",
+    "total_seconds": 150106.847
   },
-  "last_updated": "2026-12-26T21:19:30Z"
+  "last_updated": "2026-12-27T12:34:39Z"
 }
