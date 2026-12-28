@@ -1,13 +1,13 @@
 {
-  "sha": "9c8e7a2ebb9bf3a8c85a16fbefe3c2d10c15d22d",
-  "short_sha": "9c8e7a2",
-  "message": "fix: wire git to gh auth git-credential and unlock gnome-keyring on S\u2026",
-  "repo": "jitendradara12/NixOS-Hyprland",
-  "repo_name": "NixOS-Hyprland",
-  "branch": "master",
-  "date": "2026-12-26T06:42:50Z",
-  "relative_time": "14h ago",
-  "commit_url": "https://github.com/jitendradara12/NixOS-Hyprland/commit/9c8e7a2ebb9bf3a8c85a16fbefe3c2d10c15d22d",
-  "repo_url": "https://github.com/jitendradara12/NixOS-Hyprland",
-  "last_updated": "2026-12-26T21:19:31Z"
+  "sha": "b984246e7deb53d143e639cc1211e382e7e72a55",
+  "short_sha": "b984246",
+  "message": "Guard WebView retries, clarify widget state and package a PR-only pre\u2026",
+  "repo": "jitendradara12/lazyportal",
+  "repo_name": "lazyportal",
+  "branch": "perf/mobile-startup-widget",
+  "date": "2026-12-27T10:11:18Z",
+  "relative_time": "18h ago",
+  "commit_url": "https://github.com/jitendradara12/lazyportal/commit/b984246e7deb53d143e639cc1211e382e7e72a55",
+  "repo_url": "https://github.com/jitendradara12/lazyportal",
+  "last_updated": "2026-12-28T04:30:14Z"
 }
