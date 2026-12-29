@@ -1,28 +1,10 @@
 {
   "total_today": "0 secs",
-  "total_seconds": 8.334,
+  "total_seconds": 0.0,
   "is_resting": true,
-  "projects": [
-    {
-      "name": "sastauser",
-      "text": "8 secs",
-      "percent": 100.0
-    }
-  ],
-  "editors": [
-    {
-      "name": "Firefox",
-      "text": "8 secs",
-      "percent": 100.0
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "8 secs",
-      "percent": 100.0
-    }
-  ],
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "Java",
@@ -34,9 +16,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "35 hrs 50 mins",
-    "daily_average": "59 mins",
-    "total_seconds": 129036.538
+    "total": "29 hrs 18 mins",
+    "daily_average": "1 hr 6 mins",
+    "total_seconds": 105486.071
   },
-  "last_updated": "2026-12-28T15:27:24Z"
+  "last_updated": "2026-12-29T01:26:55Z"
 }
