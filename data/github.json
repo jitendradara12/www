@@ -1,13 +1,13 @@
 {
-  "sha": "ce6a6b7393b74c8d32591d99cce9b00ce3df3276",
-  "short_sha": "ce6a6b7",
-  "message": "Harden outreach sync, SQL view/RPCs, SSRF, ReDoS, and CI",
+  "sha": "11e9962c7a02fab0242650887c74af6135dfe1f4",
+  "short_sha": "11e9962",
+  "message": "Enable capped Apollo/Hunter enrichment by default in workflow",
   "repo": "techgfi/tool",
   "repo_name": "tool",
   "branch": "main",
-  "date": "2026-12-29T17:58:12Z",
-  "relative_time": "19h ago",
-  "commit_url": "https://github.com/techgfi/tool/commit/ce6a6b7393b74c8d32591d99cce9b00ce3df3276",
+  "date": "2026-12-30T12:47:47Z",
+  "relative_time": "yesterday",
+  "commit_url": "https://github.com/techgfi/tool/commit/11e9962c7a02fab0242650887c74af6135dfe1f4",
   "repo_url": "https://github.com/techgfi/tool",
-  "last_updated": "2026-12-30T13:35:15Z"
+  "last_updated": "2026-12-31T13:49:27Z"
 }
