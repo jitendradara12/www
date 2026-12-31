@@ -1,53 +1,10 @@
 {
-  "total_today": "2 hrs 12 mins",
-  "total_seconds": 7931.0,
-  "is_resting": false,
-  "projects": [
-    {
-      "name": "gfi",
-      "text": "1 hr 14 mins",
-      "percent": 56.1
-    },
-    {
-      "name": "work",
-      "text": "58 mins",
-      "percent": 43.9
-    }
-  ],
-  "editors": [
-    {
-      "name": "Codex Vscode",
-      "text": "1 hr 3 mins",
-      "percent": 48.3
-    },
-    {
-      "name": "Antigravity",
-      "text": "55 mins",
-      "percent": 41.7
-    },
-    {
-      "name": "Antigravity Desktop",
-      "text": "6 mins",
-      "percent": 5.1
-    },
-    {
-      "name": "Neovim",
-      "text": "6 mins",
-      "percent": 4.9
-    },
-    {
-      "name": "Firefox",
-      "text": "4 secs",
-      "percent": 0.1
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "2 hrs 12 mins",
-      "percent": 100.0
-    }
-  ],
+  "total_today": "0 secs",
+  "total_seconds": 0.0,
+  "is_resting": true,
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "JavaScript",
@@ -71,9 +28,9 @@
     }
   ],
   "rollup_7d": {
-    "total": "28 hrs 10 mins",
-    "daily_average": "1 hr 12 mins",
-    "total_seconds": 101449.829
+    "total": "26 hrs 18 mins",
+    "daily_average": "1 hr 14 mins",
+    "total_seconds": 94730.165
   },
-  "last_updated": "2026-12-31T13:49:26Z"
+  "last_updated": "2026-12-31T23:04:53Z"
 }
