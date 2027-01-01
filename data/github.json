@@ -1,13 +1,13 @@
 {
-  "sha": "11e9962c7a02fab0242650887c74af6135dfe1f4",
-  "short_sha": "11e9962",
-  "message": "Enable capped Apollo/Hunter enrichment by default in workflow",
+  "sha": "d836b419d6184a9609d01cab7d53bed29c1d6ebe",
+  "short_sha": "d836b41",
+  "message": "Fix sector lookups during review writes and fail the run after any ro\u2026",
   "repo": "techgfi/tool",
   "repo_name": "tool",
   "branch": "main",
-  "date": "2026-12-30T12:47:47Z",
-  "relative_time": "yesterday",
-  "commit_url": "https://github.com/techgfi/tool/commit/11e9962c7a02fab0242650887c74af6135dfe1f4",
+  "date": "2027-01-01T11:56:18Z",
+  "relative_time": "2h ago",
+  "commit_url": "https://github.com/techgfi/tool/commit/d836b419d6184a9609d01cab7d53bed29c1d6ebe",
   "repo_url": "https://github.com/techgfi/tool",
-  "last_updated": "2026-12-31T13:49:27Z"
+  "last_updated": "2027-01-01T14:25:28Z"
 }
