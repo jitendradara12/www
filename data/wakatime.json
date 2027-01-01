@@ -1,74 +1,36 @@
 {
-  "total_today": "49 mins",
-  "total_seconds": 2957.202,
-  "is_resting": false,
-  "projects": [
-    {
-      "name": "work",
-      "text": "36 mins",
-      "percent": 73.6
-    },
-    {
-      "name": "gfi",
-      "text": "13 mins",
-      "percent": 26.4
-    }
-  ],
-  "editors": [
-    {
-      "name": "Antigravity",
-      "text": "25 mins",
-      "percent": 51.4
-    },
-    {
-      "name": "Codex Vscode",
-      "text": "19 mins",
-      "percent": 38.6
-    },
-    {
-      "name": "Antigravity Desktop",
-      "text": "4 mins",
-      "percent": 10.0
-    },
-    {
-      "name": "Firefox",
-      "text": "0 secs",
-      "percent": 0.0
-    }
-  ],
-  "operating_systems": [
-    {
-      "name": "Linux",
-      "text": "49 mins",
-      "percent": 100.0
-    }
-  ],
+  "total_today": "0 secs",
+  "total_seconds": 0.0,
+  "is_resting": true,
+  "projects": [],
+  "editors": [],
+  "operating_systems": [],
   "languages": [
     {
       "name": "JavaScript",
-      "percent": 38.9
+      "percent": 37.7
     },
     {
       "name": "CSS",
-      "percent": 36.4
+      "percent": 35.3
     },
     {
       "name": "Java",
-      "percent": 19.9
+      "percent": 19.2
+    },
+    {
+      "name": "HTML",
+      "percent": 4.1
     },
     {
       "name": "PHP",
-      "percent": 3.8
-    },
-    {
-      "name": "Groovy",
-      "percent": 1.0
+      "percent": 3.7
     }
   ],
   "rollup_7d": {
-    "total": "27 hrs 10 mins",
-    "daily_average": "1 hr 3 mins",
-    "total_seconds": 97837.367
+    "total": "26 hrs 44 mins",
+    "daily_average": "52 mins",
+    "total_seconds": 96259.464
   },
-  "last_updated": "2027-01-01T14:25:27Z"
+  "last_updated": "2027-01-01T23:11:30Z"
 }
